@@ -1,2 +1,116 @@
 ---
-packer_ver: 1.12.0
+packer_ver: 1.16.3
+# signed by HashiCorp; printed by dl-checksum.sh in the andrewrothstein.hashi role
+packer_checksums:
+  # https://releases.hashicorp.com/packer/1.12.0/packer_1.12.0_SHA256SUMS
+  '1.12.0':
+    darwin_amd64: sha256:2cdaa91b640974ad65fa95b112f4604a9c272e38f7e9f9d853aa33774aa4feeb
+    darwin_arm64: sha256:448bebeb5741eebd5fdc92609e75213665366970cd607ec57e7a5516d7067b3d
+    linux_amd64: sha256:e859a76659570d1e29fa55396d5d908091bacacd4567c17770e616c4b58c9ace
+    linux_arm64: sha256:a9ea40e7757cd000836b650bd2ed825dc3af9a7d73f4e19119df4c1aa13d0fe6
+    windows_amd64: sha256:3ce4e1d9901daba3355be03efd17b0f1d34a962cb5508de5a83368ed9070b216
+  # https://releases.hashicorp.com/packer/1.13.0/packer_1.13.0_SHA256SUMS
+  '1.13.0':
+    darwin_amd64: sha256:09d5979b8e9b963f9e660e2457e69a8c79525cd0cbde69f8817039c842356c3e
+    darwin_arm64: sha256:c53bc7e835ab2e75bb60524555e3deb976fcef4e791f8613048ea225691175af
+    linux_amd64: sha256:51d5920da4f35f9de67043e3861ae61cbdf019dd87011f2c16fa6146b7e78970
+    linux_arm64: sha256:dbb7b764e8ac15376e9330d40a0a23a97baa5435a1698883551a1599cebf1976
+    windows_amd64: sha256:d5c8eba58dd0f6f50ba8c945cd31f7e093f5ffbbfcb5e9d0b40416ced4028112
+  # https://releases.hashicorp.com/packer/1.13.1/packer_1.13.1_SHA256SUMS
+  '1.13.1':
+    darwin_amd64: sha256:0da13eb3a0a1a64ade9a2ca3f94fdf0937ba3cd7eedfa095555c2b12695f9688
+    darwin_arm64: sha256:bff9fb06a0d13abb2eda9e9cab3f721d196cc9e69b720f220af61d068f02a4de
+    linux_amd64: sha256:c3401da41a47d51e2ef3e78a76f625c753b6f19e81681e4cdc3bc6e6f8c699c0
+    linux_arm64: sha256:41685f9b1326fa433d551afc160b7930490ec9f12cf975943e3cb2adca650b58
+    windows_amd64: sha256:9b0d732a89ea6aa50ac8df7342c11cec0e9535083db7f238cba086570a6be124
+  # https://releases.hashicorp.com/packer/1.14.0/packer_1.14.0_SHA256SUMS
+  '1.14.0':
+    darwin_amd64: sha256:a71345d4a15184aa5afc055c541c625b0e1e863f4a20c5908d22b7a3346fb8de
+    darwin_arm64: sha256:48346ea23421e5b77638d8d33d616ebfac371e688a1b8113b75bbc37e3c1bcdb
+    linux_amd64: sha256:ce313ccd3f7f9606cb2eb02db49607960fbaa1ed76bf24b7c4a0850ce743d66a
+    linux_arm64: sha256:d2a9775c5ae399bdfe7d4b271d45861e18425fffd325043aa8b48f83a96d00cd
+    windows_amd64: sha256:f4a5b055f71103d36cc170d20f063f3a51e74ecab8f1865288a20544c4b652a1
+  # https://releases.hashicorp.com/packer/1.14.1/packer_1.14.1_SHA256SUMS
+  '1.14.1':
+    darwin_amd64: sha256:2007fecc728188217fde61d732b59cd8a58f92c5a70127dd69415213d4ebd733
+    darwin_arm64: sha256:f3fc31635f07d9d10e70b746f1ef9e8f53095e78add90655c6458b9ac3061048
+    linux_amd64: sha256:b9c39b150fd856c6a6ab1639acc01a181d85033f4e0dc6c9ef87bbb692a59c31
+    linux_arm64: sha256:b640f5db43ab4c4ad5060cf9144fb3a9461ef56e7fd3368fc39c66eab5a2247e
+    windows_amd64: sha256:3b9a51744e343b696a15a490500758ce1f864632878d710ed18688e221639b97
+  # https://releases.hashicorp.com/packer/1.14.2/packer_1.14.2_SHA256SUMS
+  '1.14.2':
+    darwin_amd64: sha256:7ed73a8affcfa81b664b1d47db4eacd43e8038ecf2ae576b40880a64d1c80ba1
+    darwin_arm64: sha256:b053c01272f87fe669c642dfac167b0b48cfb5c119e2e946d90ef92c2407f746
+    linux_amd64: sha256:cfefdea4ac580eba7b254ef34d25b756d4961741004e3e701a1476594d13e64a
+    linux_arm64: sha256:370002d15b07c0dc47dd0d188cdea8e6746606f6fcc3b4de48d02496d71d74ee
+    windows_amd64: sha256:8d55c8ba32f645d0774ae3c7425f68d5f09b680d7da623baa6665f3e9e0d2cd1
+  # https://releases.hashicorp.com/packer/1.14.3/packer_1.14.3_SHA256SUMS
+  '1.14.3':
+    darwin_amd64: sha256:f76d02dd10d4ded95ba9b970254820d1b081e7d5720e122fd815ab01e80eb6d0
+    darwin_arm64: sha256:e50aec4714a907db4b8fd7c1a8c92075b8dd801cac420fbd98d0d0e1470a68fe
+    linux_amd64: sha256:95041cc0a30f05d5583be26a7c0b715f488e461418ce0c5d88ba204cb092bef1
+    linux_arm64: sha256:42d920291ff495702004eb941b56143dc3efd9b66743fd949b19156422029847
+    windows_amd64: sha256:6e09e9352e3ed073a3718534c8be49febe1b84dd4fbfeef5d5f219727540f595
+  # https://releases.hashicorp.com/packer/1.15.0/packer_1.15.0_SHA256SUMS
+  '1.15.0':
+    darwin_amd64: sha256:a565b825aed17ac9a7c422b5ed22e6598dd42b9f705de161695853b1f5c6bd80
+    darwin_arm64: sha256:ebd8eb03503627471f39b036ff5dbb24070d21518d59aa8cbf962386257d21a4
+    linux_amd64: sha256:2fd1149c5c6c7604ced64d7b56638af05f6b7ed3f6835182bc913ddaba1f16b8
+    linux_arm64: sha256:1687f43bd120601f62e54b970b1cc06f83e95897357dc5c679b57ec9d2fb40a7
+    windows_amd64: sha256:5cf875e39b5d4ad552dd0e6f52a6e46c6d0b6b0ee1f8104824445892febe58c6
+  # https://releases.hashicorp.com/packer/1.15.1/packer_1.15.1_SHA256SUMS
+  '1.15.1':
+    darwin_amd64: sha256:b574a86fae94f097cfce1b49830efa35071125496b6ca6f4f4665c5a7717d55d
+    darwin_arm64: sha256:dc7101854964dce31d379f9a66a1b3256381242dd670dcad25add6f2f299d934
+    linux_amd64: sha256:648d704bec73805a5508ed612185a9e5858ca7d57b730b88b1a54c3af3a91f5f
+    linux_arm64: sha256:a8d68f1746ecacaf8fa9d364aa086249958a0a1f67c90b8a4f165ff024c0e58e
+    windows_amd64: sha256:4719757854efcd0a956a5b653002bf994b7448d589771b111eb9b2393bf07ed1
+  # https://releases.hashicorp.com/packer/1.15.2/packer_1.15.2_SHA256SUMS
+  '1.15.2':
+    darwin_amd64: sha256:bd41944e993441332653e064266135c7945fc9d41c8dc080ff90109ebafc9ce6
+    darwin_arm64: sha256:42347a2f3abce00ad6b064ce71db275ac1409ff5ae3dbba93003e49ec3bd32e1
+    linux_amd64: sha256:8cc4bc94a7e6d8806dd754869945287918aaa3c55bebdfa5169e33cd1dcf35c6
+    linux_arm64: sha256:03543af87e164eedc6cd8d590f559d1b8d5d9c175f44d7ee1f4e88ae65bce918
+    windows_amd64: sha256:881e94ccb36303a56077e69be05b87fca8e30a9b066dedffce3055a74a6be4d2
+  # https://releases.hashicorp.com/packer/1.15.3/packer_1.15.3_SHA256SUMS
+  '1.15.3':
+    darwin_amd64: sha256:7718bee4a580d7c486263f10a28d00db7e8c600af08102ae118592ee30a50892
+    darwin_arm64: sha256:cca1601f2d187b084aa875183ae70e85521df0475fc0f61a7380e46df8980289
+    linux_amd64: sha256:9ed712c9a8f223c7985d7d21c6b65744bf1c66b8aca333232b96f5ae3fd9c90d
+    linux_arm64: sha256:ebf06f8f30a7e3bc69fa33ac8a5dfffefd70187df4541cccc6ef3f325b8ae4f1
+    windows_amd64: sha256:f0a256f13f8217070309f690e15ba76d53667f72da8efbcd33179d41c883ebdd
+  # https://releases.hashicorp.com/packer/1.15.4/packer_1.15.4_SHA256SUMS
+  '1.15.4':
+    darwin_amd64: sha256:b3be60b44dcb74e7962afe22cc10b89a09c74b626fcd52f49ecee32b07b99e71
+    darwin_arm64: sha256:d95ba177dd2ebb84d7d155493b4188ec2a519d2c3b041528db5b63a6aff9da80
+    linux_amd64: sha256:15f97a6a99645c7d5308c609973b5280837b38e112beac413ccbce80da927cf1
+    linux_arm64: sha256:23e6d2e596dd9e2527e0f7bea9aedd26059729375a0d17c462c2621f1b97b82d
+    windows_amd64: sha256:a50db29fae2972f5e5d05ecee23f80e303d605f8132dc2167848fc89184f044b
+  # https://releases.hashicorp.com/packer/1.16.0/packer_1.16.0_SHA256SUMS
+  '1.16.0':
+    darwin_amd64: sha256:64c4aa9a3176f89496360843bc8747238c9ad32ddc68bc5281207ae342d45be9
+    darwin_arm64: sha256:6530042cf8f8a1f96b6607cb22b5be298be53b400cd4a2c81ab8b946964fccda
+    linux_amd64: sha256:5edcd14ab59b535040c512dbecd6ec9ef976a000b073c19d93e4c431c948581e
+    linux_arm64: sha256:cf18f03460d92265d49b56befff333e80641d845822799eab04357c39f75b5d7
+    windows_amd64: sha256:91a378d4e7f9c5363caa196e23fd78717da31d12fc6069c8bb892cdacceb2eb8
+  # https://releases.hashicorp.com/packer/1.16.1/packer_1.16.1_SHA256SUMS
+  '1.16.1':
+    darwin_amd64: sha256:e3655fb154e718526c3bcaacf327e6247e55945d2fefd59f84f535750f7ef5c4
+    darwin_arm64: sha256:c45cb1f851971e8a340c4a36434273cf2c8ef0cc7f5b3ac65588a3539b1df424
+    linux_amd64: sha256:af38a9e93e4ed1b9ca68206ae969c64c300c82a3dde46a780dfa629f0867f651
+    linux_arm64: sha256:4784ac0b9228a61f3ecb3861dbf0bf9ebeab6ddb0f5a10466126b8daa5db0de5
+    windows_amd64: sha256:48e9b25ecf807959a1dcb9aa9b074e6fcd08c7b7ed89803538647c5873dbc95b
+  # https://releases.hashicorp.com/packer/1.16.2/packer_1.16.2_SHA256SUMS
+  '1.16.2':
+    darwin_amd64: sha256:cca17e6889754c8f6e9d9a2646a9f9cc650a70dfdafc8e7da7e5279977b7d812
+    darwin_arm64: sha256:3d7e4df8e7e8c21bdf495c4f63ad9189e22540dc8126dee6db791aa8519e8b3a
+    linux_amd64: sha256:abbfe0cf74985084112659b53e3565f264f70a20914c3b7c4f789f54f61c2414
+    linux_arm64: sha256:5d7d6de86a49b2d64f3c0eef5766855b580e10a7c45bd6605ba8f1dead7815ea
+    windows_amd64: sha256:1b3984ae7f5954cc3ae416b527ae5c5a747ea7bb7977366038609199be4a2710
+  # https://releases.hashicorp.com/packer/1.16.3/packer_1.16.3_SHA256SUMS
+  '1.16.3':
+    darwin_amd64: sha256:b524e8aba9083ecc1945a9c1de28846e141caad36dca8ee6700b24d3bac580b3
+    darwin_arm64: sha256:ff6184d8c9c633c177d6b6e96965cf735fdfb797d9401d14ab0d7644850a2e08
+    linux_amd64: sha256:9d625866a239583652e6ea210234abfd6416a27459cd482e5a03a845b9726d6c
+    linux_arm64: sha256:47f27ba2f2b313fc259e549d6bf9512b8f2a10fda9fdf4abd6aff8f267e7a032
+    windows_amd64: sha256:257bb1af9ff9771aaa5542ee764c439d0983b6e28d6ae2f6e0e3b586489bc108

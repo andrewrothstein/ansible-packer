@@ -7,3 +7,4 @@
       - name: '{{ packer_app.name | default("packer") }}'
         ver: '{{ packer_app.ver | default(packer_ver) }}'
         meta: '{{ packer_app.meta | default("") }}'
+        checksums: '{{ packer_app.checksums | default(packer_checksums) }}'
