@@ -19,17 +19,17 @@ galaxy_info:
     - name: Debian
       versions:
         - bookworm
-        - bullseye
+        - trixie
     - name: EL
       versions:
-        - '8'
+        - '10'
         - '9'
     - name: Fedora
       versions:
-        - '40'
-        - '41'
+        - all
     - name: Ubuntu
       versions:
         - jammy
         - noble
+        - resolute
   role_name: packer
